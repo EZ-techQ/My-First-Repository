@@ -2,3 +2,5 @@ GitHubで新しいファイルをブラウザ上から作成する練習です
 note.txt を作成しました
 
 GitHub Desktopでnote.txtを編集する練習です。
+
+ブラウザからnote.txtを編集する練習です。
